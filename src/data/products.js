@@ -53,7 +53,7 @@ const products = [
     price: 69.99,
     description: 'Latest model smartphone with advanced features.',
     image:
-      'https://dakauf.eu/wp-content/uploads/2024/08/Google-Pixel-9-Pro-XL-16GB-256GB-Porcelain.png'
+      'https://m.media-amazon.com/images/I/51hMSDdGAtL._SX679_.jpg'
   },
   {
     id: 8,
